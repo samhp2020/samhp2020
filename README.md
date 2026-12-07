@@ -1,83 +1,104 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c6ff&height=220&section=header&text=Kundan%20Krishan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20Builder%20%7C%20Entrepreneur&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0052D4,100:00C6FF&height=230&section=header&text=KUNDAN%20KRISHAN&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20AI%20BUILDER%20%7C%20ENTREPRENEUR&descAlignY=60&descSize=16" width="100%"/>
 
-# Hey, I'm Kundan 👋
+# Hey, I'm Kundan Krishan 👋
 
-### Building Ideas Into Real Products
+### Turning Ideas Into Technology. Building Products That Matter.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=AI+%26+Software+Developer;Building+an+AI-Powered+Market+Terminal;Creator+of+Labour+Attendance;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=AI+%26+Software+Developer;Creator+of+RioX+AI+Market+Terminal;Published+Android+App+Developer;Technology+%2B+Business+%2B+Innovation" />
 
 <br/>
 
 <a href="https://github.com/samhp2020">
-<img src="https://img.shields.io/badge/GitHub-samhp2020-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-samhp2020-181717?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://play.google.com/store/apps/details?id=com.riox.labourattendance">
-<img src="https://img.shields.io/badge/Google_Play-Labour_Attendance-34A853?style=for-the-badge&logo=googleplay" />
+<img src="https://img.shields.io/badge/Google_Play-Labour_Attendance-34A853?style=for-the-badge&logo=googleplay"/>
 </a>
 
 <br/><br/>
 
-**I don't just write code. I build products that solve real problems.**
+**I believe in building real products, not just writing code.**
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a developer and entrepreneur from India with a background in Business Analytics and Commerce.
+I'm Kundan Krishan, a developer and entrepreneur from India with a background in Commerce and Business Analytics.
 
-I enjoy combining business thinking, technology, and AI to build applications that make everyday work smarter.
+My passion lies at the intersection of technology, artificial intelligence, financial markets, and entrepreneurship.
 
-- 🚀 Building AI-powered software and real-world applications.
-- 📊 Developing an AI Market Terminal for Indian financial markets.
-- 📱 Creator of Labour Attendance, an Android app published on Google Play.
-- 🧠 Exploring artificial intelligence, automation, and financial technology.
-- 💡 Interested in turning innovative ideas into useful products.
+I enjoy transforming ideas into practical software products that solve real-world problems.
 
-> "Think like an entrepreneur. Build like an engineer."
+- 🚀 Building AI-powered applications and software products.
+- 📈 Creator of RioX AI Market Terminal.
+- 📱 Published Android app developer.
+- 🤖 Exploring AI, automation, and intelligent systems.
+- 💻 Interested in financial technology and data analytics.
+- 💡 Passionate about entrepreneurship and innovation.
+
+**My philosophy:** Think like an entrepreneur. Build like an engineer.
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 My Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
 
-### 📈 AI Market Terminal
+## 📈 RioX AI Market Terminal
 
-An AI-powered desktop trading terminal designed to simplify market research and analysis.
+<img src="https://img.shields.io/badge/PROJECT-RIOX%20TERMINAL-0052CC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-POWERED-00C6FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PLATFORM-DESKTOP-181717?style=for-the-badge"/>
 
-**Key Features**
-- Live Indian market data
-- AI-powered market insights
-- Technical analysis and trading signals
-- Financial news and market intelligence
-- Broker integration
+### An AI-Powered Indian Stock Market Terminal
 
-</td>
-<td width="50%">
+A project focused on bringing market intelligence, financial analysis, live market data, and AI-powered insights into one trading environment.
 
-### 📱 Labour Attendance
+**Explore the RioX ecosystem:**
 
-A published Android application designed to simplify labour attendance management.
-
-**Key Features**
-- Digital attendance tracking
-- Workforce management
-- Practical mobile experience
-- Real-world business application
-
-<a href="https://play.google.com/store/apps/details?id=com.riox.labourattendance">
-<img src="https://img.shields.io/badge/Download_on-Google_Play-34A853?style=for-the-badge&logo=googleplay" />
+<a href="https://github.com/samhp2020/riox-ai-market-terminal">
+<img src="https://img.shields.io/badge/🌐_OFFICIAL_REPOSITORY-Visit_Project-0052CC?style=for-the-badge"/>
 </a>
 
-</td>
-</tr>
-</table>
+<a href="https://github.com/samhp2020/riox-ai-market-terminal-source">
+<img src="https://img.shields.io/badge/💻_SOURCE_TEMPLATE-Explore_Source-181717?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/samhp2020/riox-ai-market-terminal-macos">
+<img src="https://img.shields.io/badge/🍎_MACOS_VERSION-Explore_Repository-555555?style=for-the-badge"/>
+</a>
+
+<br/>
+
+| Repository | Description |
+|:---|:---|
+| [RioX AI Market Terminal](https://github.com/samhp2020/riox-ai-market-terminal) | Official downloads, documentation, releases and licensing |
+| [RioX Source](https://github.com/samhp2020/riox-ai-market-terminal-source) | Public source template |
+| [RioX macOS](https://github.com/samhp2020/riox-ai-market-terminal-macos) | macOS project repository |
+
+</div>
+
+---
+
+## 📱 Labour Attendance
+
+<img src="https://img.shields.io/badge/STATUS-PUBLISHED-34A853?style=for-the-badge&logo=googleplay"/>
+
+A mobile application designed to simplify labour attendance management and workforce tracking.
+
+**Available on Google Play Store:**
+
+<div align="center">
+
+<a href="https://play.google.com/store/apps/details?id=com.riox.labourattendance">
+<img src="https://img.shields.io/badge/GET_IT_ON-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
@@ -85,74 +106,29 @@ A published Android application designed to simplify labour attendance managemen
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,html,css,git,github,vscode&perline=6" />
+### Development
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nodejs,html,css,git,github,vscode&perline=5"/>
 
-| Domain | Focus |
-|:---|:---|
-| Artificial Intelligence | AI applications & automation |
-| Financial Technology | Trading tools & market analytics |
-| Software Development | Desktop & Android applications |
-| Data Analytics | Business & financial data |
-| Entrepreneurship | Product building & innovation |
+### Areas of Interest
 
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/samhp2020">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=samhp2020&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-</a>
-
-<a href="https://github.com/samhp2020">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samhp2020&layout=compact&theme=tokyonight&hide_border=true" />
-</a>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=samhp2020&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Financial_Technology-008080?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Analytics-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Automation-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Entrepreneurship-181717?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🌌 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=samhp2020&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
+## 📊 GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/samhp2020">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=samhp2020&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 </a>
 
-<a href="https://play.google.com/store/apps/details?id=com.riox.labourattendance">
-<img src="https://img.shields.io/badge/My_App-Labour_Attendance-34A853?style=for-the-badge&logo=googleplay" />
-</a>
-
-<br/><br/>
-
-**Always open to learning, building, and collaborating on exciting ideas.**
-
-### Thanks for visiting! ⭐
-
-If you like my work, consider giving my repositories a star.
-
-<img src="https://komarev.com/ghpvc/?username=samhp2020&style=for-the-badge&color=00c6ff&label=PROFILE+VIEWS" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c6ff&height=120&section=footer" width="100%"/>
+<a href="https://github.com/samhp2020">
+<img height="180" src="https://github-readme-stats.vercel.app/api
