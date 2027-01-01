@@ -98,6 +98,10 @@ A mobile application designed to simplify labour attendance management and workf
 <img src="https://img.shields.io/badge/GET_IT_ON-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white"/>
 </a>
 
+<a href="https://www.youtube.com/@rioxterminal">
+<img src="https://img.shields.io/badge/YouTube-RioX_Terminal-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
 </div>
 
 ---
