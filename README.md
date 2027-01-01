@@ -16,6 +16,9 @@
 <a href="https://play.google.com/store/apps/details?id=com.riox.labourattendance">
 <img src="https://img.shields.io/badge/Google_Play-Labour_Attendance-34A853?style=for-the-badge&logo=googleplay"/>
 </a>
+<a href="https://www.youtube.com/@rioxterminal">
+<img src="https://img.shields.io/badge/YouTube-RioX_Terminal-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
 
 <br/><br/>
 
@@ -70,10 +73,6 @@ A project focused on bringing market intelligence, financial analysis, live mark
 
 <a href="https://github.com/samhp2020/riox-ai-market-terminal-macos">
 <img src="https://img.shields.io/badge/🍎_MACOS_VERSION-Explore_Repository-555555?style=for-the-badge"/>
-</a>
-
-<a href="https://www.youtube.com/@rioxterminal">
-<img src="https://img.shields.io/badge/YouTube-RioX_Terminal-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 <br/>
